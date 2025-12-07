@@ -7,7 +7,8 @@ const getInitialTheme = () => {
     if (savedTheme) {
         return savedTheme;
     }
-    return window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    // Modo escuro como padrão
+    return 'dark';
 };
 
 const applyTheme = (theme) => {
