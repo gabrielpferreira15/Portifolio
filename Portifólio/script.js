@@ -1,13 +1,8 @@
-// ========================================
-// MODO CLARO / ESCURO
-// ========================================
-
 const getInitialTheme = () => {
     const savedTheme = localStorage.getItem('theme');
     if (savedTheme) {
         return savedTheme;
     }
-    // Modo escuro como padrão
     return 'dark';
 };
 
